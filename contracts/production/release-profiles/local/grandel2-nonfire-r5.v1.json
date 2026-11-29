@@ -10,7 +10,7 @@
     "actions_dispatch_authority": false,
     "retained_profile": {
       "path": "contracts/production/release-profiles/grandel2-nonfire-r5.v1.json",
-      "sha256": "e2083979f83f713fcf823dc74b2a56ac85065ff7ded0c2637c23dd854cedf137"
+      "sha256": "e0e5045aa7233690b7957f5e21d0db280f7147ede40eb8dcf6f7570902a5c3a5"
     },
     "product_id": "NATIVE_REGISTRY:LIXIL::グランデル2",
     "scope": "GRANDEL2_NON_FIRE_R5_ADOPTED_RUNTIME_PUBLICATION_20261129"
