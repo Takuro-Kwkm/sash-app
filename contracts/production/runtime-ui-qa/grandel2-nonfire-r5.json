@@ -1,0 +1,599 @@
+{
+  "product_id": "FORMAL:LIXIL_GRANDEL2_NON_FIRE",
+  "manifest_file_id": "158cOX1uW5RurJx8-pCBkN1xYigLI6Po4",
+  "viewports": [
+    1280,
+    768,
+    390
+  ],
+  "rows": [
+    {
+      "id": "STANDARD_MANUAL_REQUEST",
+      "seed": {
+        "grade_family": "STANDARD",
+        "insulation_grade": "ST2",
+        "design_code": "156",
+        "door_configuration": "SINGLE",
+        "opening_hand": "RIGHT",
+        "door_color": "AK",
+        "frame_threshold_type": "STANDUP",
+        "frame_angle": "WITHOUT_ANGLE",
+        "size_mode": "STANDARD",
+        "frame_width_mm": 939,
+        "frame_height_mm": 2330,
+        "handle_type": "S",
+        "handle_color": "BLACK",
+        "lock_system": "MANUAL",
+        "handle_finish": "GENERAL",
+        "manual_key_type": "DN",
+        "door_closer": "TWO_STOP",
+        "quantity": 2
+      },
+      "expected_valid": true,
+      "expected_quantity": 2,
+      "expected_confirmation_ids": [
+        "G2-GAP-FRAME-COLOR",
+        "G2-GAP-GLASS",
+        "G2-GAP-MANUFACTURE",
+        "G2-GAP-PRICE",
+        "G2-GAP-BOM-CODE",
+        "G2-GAP-DECORATION"
+      ],
+      "expected_output_dimensions": [
+        939,
+        2330
+      ],
+      "hidden_fields": [
+        "frame_width_mm",
+        "frame_height_mm"
+      ],
+      "control_expectations": {
+        "standard_size": {
+          "tag": "SELECT",
+          "labels": [
+            "W 939 × H 2,330 mm"
+          ]
+        }
+      }
+    },
+    {
+      "id": "FAMILOCK_REQUEST",
+      "seed": {
+        "grade_family": "STANDARD",
+        "insulation_grade": "ST2",
+        "design_code": "156",
+        "door_configuration": "SINGLE",
+        "opening_hand": "RIGHT",
+        "door_color": "AK",
+        "frame_threshold_type": "STANDUP",
+        "frame_angle": "WITHOUT_ANGLE",
+        "size_mode": "STANDARD",
+        "frame_width_mm": 939,
+        "frame_height_mm": 2330,
+        "handle_type": "S",
+        "handle_color": "BLACK",
+        "lock_system": "FAMILOCK",
+        "handle_finish": "GENERAL",
+        "door_closer": "TWO_STOP",
+        "lock_power_type": "BATTERY",
+        "familock_key_set": "CARD",
+        "familock_remote_count": 0,
+        "outdoor_reader": "STANDARD",
+        "quantity": 1
+      },
+      "expected_valid": true,
+      "expected_quantity": 1,
+      "expected_confirmation_ids": [
+        "G2-GAP-FRAME-COLOR",
+        "G2-GAP-GLASS",
+        "G2-GAP-MANUFACTURE",
+        "G2-GAP-PRICE",
+        "G2-GAP-BOM-CODE",
+        "G2-GAP-DECORATION"
+      ],
+      "expected_output_dimensions": [
+        939,
+        2330
+      ],
+      "hidden_fields": [
+        "frame_width_mm",
+        "frame_height_mm"
+      ],
+      "control_expectations": {
+        "standard_size": {
+          "tag": "SELECT",
+          "labels": [
+            "W 939 × H 2,330 mm"
+          ]
+        }
+      }
+    },
+    {
+      "id": "SITE_FIRE_CONFIRMATION",
+      "seed": {
+        "grade_family": "STANDARD",
+        "insulation_grade": "ST2",
+        "design_code": "156",
+        "door_configuration": "SINGLE",
+        "opening_hand": "RIGHT",
+        "door_color": "AK",
+        "frame_threshold_type": "STANDUP",
+        "frame_angle": "WITHOUT_ANGLE",
+        "size_mode": "STANDARD",
+        "frame_width_mm": 939,
+        "frame_height_mm": 2330,
+        "handle_type": "S",
+        "handle_color": "BLACK",
+        "lock_system": "MANUAL",
+        "handle_finish": "GENERAL",
+        "manual_key_type": "DN",
+        "door_closer": "TWO_STOP",
+        "site_fire_zone": "FIRE",
+        "quantity": 1
+      },
+      "expected_valid": true,
+      "expected_quantity": 1,
+      "expected_confirmation_ids": [
+        "G2-GAP-FRAME-COLOR",
+        "G2-GAP-GLASS",
+        "G2-GAP-MANUFACTURE",
+        "G2-GAP-PRICE",
+        "G2-GAP-BOM-CODE",
+        "G2-GAP-DECORATION",
+        "G2-CONFIRM-SITE-FIRE"
+      ],
+      "expected_output_dimensions": [
+        939,
+        2330
+      ],
+      "hidden_fields": [
+        "frame_width_mm",
+        "frame_height_mm"
+      ],
+      "control_expectations": {
+        "standard_size": {
+          "tag": "SELECT",
+          "labels": [
+            "W 939 × H 2,330 mm"
+          ]
+        }
+      }
+    },
+    {
+      "id": "G2-RESET-THRESHOLD",
+      "seed": {
+        "grade_family": "STANDARD",
+        "insulation_grade": "ST2",
+        "design_code": "156",
+        "door_configuration": "SINGLE",
+        "opening_hand": "RIGHT",
+        "door_color": "AK",
+        "frame_threshold_type": "STANDUP",
+        "frame_angle": "WITHOUT_ANGLE",
+        "size_mode": "STANDARD",
+        "frame_width_mm": 939,
+        "frame_height_mm": 2330,
+        "handle_type": "S",
+        "handle_color": "BLACK",
+        "lock_system": "MANUAL",
+        "handle_finish": "GENERAL",
+        "manual_key_type": "DN",
+        "door_closer": "TWO_STOP",
+        "option_lower_sill_baseboard": true,
+        "option_kick_plate": true,
+        "option_key_lubricant": true,
+        "quantity": 1
+      },
+      "expected_valid": true,
+      "expected_quantity": 1,
+      "expected_confirmation_ids": [
+        "G2-GAP-FRAME-COLOR",
+        "G2-GAP-GLASS",
+        "G2-GAP-MANUFACTURE",
+        "G2-GAP-PRICE",
+        "G2-GAP-BOM-CODE",
+        "G2-GAP-DECORATION"
+      ],
+      "actions": [
+        {
+          "field": "frame_threshold_type",
+          "value": "FLAT",
+          "expected": {
+            "grade_family": "STANDARD",
+            "insulation_grade": "ST2",
+            "design_code": "156",
+            "door_configuration": "SINGLE",
+            "opening_hand": "RIGHT",
+            "door_color": "AK",
+            "frame_angle": "WITHOUT_ANGLE",
+            "size_mode": "STANDARD",
+            "frame_width_mm": 939,
+            "frame_height_mm": 2330,
+            "handle_type": "S",
+            "handle_color": "BLACK",
+            "lock_system": "MANUAL",
+            "handle_finish": "GENERAL",
+            "manual_key_type": "DN",
+            "door_closer": "TWO_STOP",
+            "option_key_lubricant": true
+          },
+          "cleared": [
+            "option_kick_plate",
+            "option_lower_sill_baseboard"
+          ]
+        }
+      ],
+      "hidden_fields": [
+        "frame_width_mm",
+        "frame_height_mm"
+      ],
+      "control_expectations": {
+        "standard_size": {
+          "tag": "SELECT",
+          "labels": [
+            "W 939 × H 2,330 mm"
+          ]
+        }
+      }
+    },
+    {
+      "id": "G2-RESET-POST",
+      "seed": {
+        "grade_family": "STANDARD",
+        "insulation_grade": "ST2",
+        "design_code": "156",
+        "door_configuration": "SINGLE",
+        "opening_hand": "RIGHT",
+        "door_color": "AK",
+        "frame_threshold_type": "STANDUP",
+        "frame_angle": "WITHOUT_ANGLE",
+        "size_mode": "STANDARD",
+        "frame_width_mm": 939,
+        "frame_height_mm": 2330,
+        "handle_type": "S",
+        "handle_color": "BLACK",
+        "lock_system": "MANUAL",
+        "handle_finish": "GENERAL",
+        "manual_key_type": "DN",
+        "door_closer": "TWO_STOP",
+        "site_fire_zone": "GENERAL",
+        "option_post_slot": true,
+        "option_key_lubricant": true,
+        "quantity": 1
+      },
+      "expected_valid": true,
+      "expected_quantity": 1,
+      "expected_confirmation_ids": [
+        "G2-GAP-FRAME-COLOR",
+        "G2-GAP-GLASS",
+        "G2-GAP-MANUFACTURE",
+        "G2-GAP-PRICE",
+        "G2-GAP-BOM-CODE",
+        "G2-GAP-DECORATION"
+      ],
+      "actions": [
+        {
+          "field": "site_fire_zone",
+          "value": "QUASI_FIRE",
+          "expected": {
+            "grade_family": "STANDARD",
+            "insulation_grade": "ST2",
+            "design_code": "156",
+            "door_configuration": "SINGLE",
+            "opening_hand": "RIGHT",
+            "door_color": "AK",
+            "frame_threshold_type": "STANDUP",
+            "frame_angle": "WITHOUT_ANGLE",
+            "size_mode": "STANDARD",
+            "frame_width_mm": 939,
+            "frame_height_mm": 2330,
+            "handle_type": "S",
+            "handle_color": "BLACK",
+            "lock_system": "MANUAL",
+            "handle_finish": "GENERAL",
+            "manual_key_type": "DN",
+            "door_closer": "TWO_STOP",
+            "option_key_lubricant": true
+          },
+          "cleared": [
+            "option_post_slot"
+          ]
+        }
+      ],
+      "hidden_fields": [
+        "frame_width_mm",
+        "frame_height_mm"
+      ],
+      "control_expectations": {
+        "standard_size": {
+          "tag": "SELECT",
+          "labels": [
+            "W 939 × H 2,330 mm"
+          ]
+        }
+      }
+    },
+    {
+      "id": "G2-RETAIN-COLOR",
+      "seed": {
+        "grade_family": "STANDARD",
+        "insulation_grade": "ST2",
+        "design_code": "156",
+        "door_configuration": "SINGLE",
+        "opening_hand": "RIGHT",
+        "door_color": "AK",
+        "frame_threshold_type": "STANDUP",
+        "frame_angle": "WITHOUT_ANGLE",
+        "size_mode": "STANDARD",
+        "frame_width_mm": 939,
+        "frame_height_mm": 2330,
+        "handle_type": "S",
+        "handle_color": "BLACK",
+        "lock_system": "MANUAL",
+        "handle_finish": "GENERAL",
+        "manual_key_type": "DN",
+        "door_closer": "TWO_STOP",
+        "quantity": 1
+      },
+      "expected_valid": true,
+      "expected_quantity": 1,
+      "expected_confirmation_ids": [
+        "G2-GAP-FRAME-COLOR",
+        "G2-GAP-GLASS",
+        "G2-GAP-MANUFACTURE",
+        "G2-GAP-PRICE",
+        "G2-GAP-BOM-CODE",
+        "G2-GAP-DECORATION"
+      ],
+      "actions": [
+        {
+          "field": "design_code",
+          "value": "155",
+          "expected": {
+            "grade_family": "STANDARD",
+            "insulation_grade": "ST2",
+            "door_configuration": "SINGLE",
+            "opening_hand": "RIGHT",
+            "door_color": "AK",
+            "frame_threshold_type": "STANDUP",
+            "frame_angle": "WITHOUT_ANGLE",
+            "size_mode": "STANDARD",
+            "frame_width_mm": 939,
+            "frame_height_mm": 2330,
+            "handle_type": "S",
+            "handle_color": "BLACK",
+            "lock_system": "MANUAL",
+            "handle_finish": "GENERAL",
+            "manual_key_type": "DN",
+            "door_closer": "TWO_STOP"
+          },
+          "cleared": []
+        }
+      ],
+      "hidden_fields": [
+        "frame_width_mm",
+        "frame_height_mm"
+      ],
+      "control_expectations": {
+        "standard_size": {
+          "tag": "SELECT",
+          "labels": [
+            "W 939 × H 2,330 mm"
+          ]
+        }
+      }
+    },
+    {
+      "id": "CUSTOM_XLSX_REQUEST",
+      "seed": {
+        "grade_family": "STANDARD",
+        "insulation_grade": "ST2",
+        "door_configuration": "SINGLE",
+        "design_code": "156",
+        "door_color": "AK",
+        "opening_hand": "RIGHT",
+        "door_closer": "TWO_STOP",
+        "handle_type": "S",
+        "handle_color": "BLACK",
+        "lock_system": "MANUAL",
+        "handle_finish": "GENERAL",
+        "manual_key_type": "DN",
+        "frame_threshold_type": "STANDUP",
+        "frame_angle": "WITHOUT_ANGLE",
+        "size_mode": "CUSTOM",
+        "custom_axes": "BOTH",
+        "frame_width_mm": 900,
+        "frame_height_mm": 2200,
+        "site_fire_zone": "QUASI_FIRE",
+        "quantity": 3
+      },
+      "expected_valid": true,
+      "expected_quantity": 3,
+      "expected_confirmation_ids": [
+        "G2-GAP-FRAME-COLOR",
+        "G2-GAP-GLASS",
+        "G2-GAP-MANUFACTURE",
+        "G2-GAP-PRICE",
+        "G2-GAP-BOM-CODE",
+        "G2-GAP-DECORATION",
+        "G2-CONFIRM-SITE-FIRE"
+      ],
+      "expected_output_dimensions": [
+        900,
+        2200
+      ],
+      "hidden_fields": [
+        "standard_size"
+      ],
+      "number_fields": [
+        "frame_width_mm",
+        "frame_height_mm"
+      ],
+      "output_contains": [
+        "サイズ区分: 特注サイズ",
+        "依頼数量: 3"
+      ]
+    },
+    {
+      "id": "PROHIBITED_HANDLE_REJECTED",
+      "seed": {
+        "grade_family": "STANDARD",
+        "insulation_grade": "ST2",
+        "design_code": "175",
+        "door_configuration": "SINGLE",
+        "opening_hand": "RIGHT",
+        "door_color": "JT",
+        "frame_threshold_type": "STANDUP",
+        "frame_angle": "WITHOUT_ANGLE",
+        "size_mode": "STANDARD",
+        "frame_width_mm": 939,
+        "frame_height_mm": 2330,
+        "handle_type": "A",
+        "handle_color": "BLACK",
+        "lock_system": "FAMILOCK",
+        "handle_finish": "GENERAL",
+        "door_closer": "TWO_STOP",
+        "lock_power_type": "BATTERY",
+        "familock_key_set": "CARD",
+        "familock_remote_count": 0,
+        "outdoor_reader": "KEYPAD_SET",
+        "quantity": 1
+      },
+      "expected_valid": false,
+      "expected_quantity": 1,
+      "expected_confirmation_ids": [
+        "G2-GAP-FRAME-COLOR",
+        "G2-GAP-GLASS",
+        "G2-GAP-MANUFACTURE",
+        "G2-GAP-PRICE",
+        "G2-GAP-BOM-CODE",
+        "G2-GAP-DECORATION"
+      ],
+      "expected_output_dimensions": [
+        939,
+        2330
+      ],
+      "hidden_fields": [
+        "frame_width_mm",
+        "frame_height_mm"
+      ],
+      "control_expectations": {
+        "standard_size": {
+          "tag": "SELECT",
+          "labels": [
+            "W 939 × H 2,330 mm"
+          ]
+        }
+      }
+    }
+  ],
+  "hidden_fields": [
+    "frame_color_confirmation",
+    "glass_detail_confirmation",
+    "manufacturing_confirmation",
+    "price_confirmation",
+    "bom_code_confirmation",
+    "decorative_option_request"
+  ],
+  "number_fields": [
+    "quantity"
+  ],
+  "ordered_fields": [
+    "grade_family",
+    "insulation_grade",
+    "door_configuration",
+    "design_code",
+    "child_door_glazing",
+    "door_color",
+    "opening_hand",
+    "door_closer",
+    "handle_type",
+    "handle_color",
+    "lock_system",
+    "handle_finish",
+    "manual_key_type",
+    "lock_power_type",
+    "familock_option_plan",
+    "familock_key_set",
+    "familock_remote_count",
+    "outdoor_reader",
+    "frame_threshold_type",
+    "frame_angle",
+    "size_mode",
+    "standard_size",
+    "custom_axes",
+    "frame_width_mm",
+    "frame_height_mm",
+    "site_fire_zone",
+    "option_lower_sill_baseboard",
+    "option_kick_plate",
+    "option_aluminum_inside_trim",
+    "option_inside_frame_angle",
+    "option_wreath_hook",
+    "option_key_lubricant",
+    "option_post_slot",
+    "option_hinge_spacer",
+    "option_height_spacer",
+    "option_frame_anchor",
+    "home_master_key",
+    "quantity",
+    "frame_color_confirmation",
+    "glass_detail_confirmation",
+    "manufacturing_confirmation",
+    "price_confirmation",
+    "bom_code_confirmation",
+    "decorative_option_request"
+  ],
+  "expected_field_labels": {
+    "grade_family": "仕様グレード",
+    "insulation_grade": "断熱グレード",
+    "design_code": "ドアデザイン",
+    "door_configuration": "開き形式",
+    "child_door_glazing": "子扉採光",
+    "door_color": "本体色",
+    "opening_hand": "開き勝手",
+    "door_closer": "ドアクローザ",
+    "handle_type": "ハンドル種類",
+    "handle_color": "ハンドル色",
+    "lock_system": "錠システム",
+    "handle_finish": "ハンドル表面仕様",
+    "manual_key_type": "手動キー",
+    "lock_power_type": "FamiLock電源方式",
+    "familock_option_plan": "FamiLock操作機器プラン",
+    "familock_key_set": "FamiLockキーセット",
+    "familock_remote_count": "同梱リモコン数",
+    "outdoor_reader": "屋外リーダー",
+    "frame_threshold_type": "下枠納まり",
+    "frame_angle": "枠アングル",
+    "size_mode": "サイズ区分",
+    "custom_axes": "特注する寸法軸",
+    "frame_width_mm": "希望枠外幅W",
+    "frame_height_mm": "希望枠外高さH",
+    "site_fire_zone": "現場の防火地域区分",
+    "option_lower_sill_baseboard": "下枠巾木",
+    "option_kick_plate": "下枠巾木用キックプレート",
+    "option_aluminum_inside_trim": "アルミ室内額縁",
+    "option_inside_frame_angle": "室内額縁固定用アングル",
+    "option_wreath_hook": "後付リースフック",
+    "option_key_lubricant": "鍵穴用パウダー潤滑剤",
+    "option_post_slot": "壁付防風ポストぐち",
+    "option_hinge_spacer": "丁番スペーサー",
+    "option_height_spacer": "高さ調整スペーサー",
+    "option_frame_anchor": "上・たて枠用アンカー",
+    "home_master_key": "ホームマスターキー希望",
+    "quantity": "依頼数量",
+    "standard_size": "規格寸法（枠外W×H）"
+  },
+  "internal_tokens": [
+    "CANDIDATE:LIXIL_GRANDEL2_NON_FIRE",
+    "NATIVE_REGISTRY:",
+    "G2-GAP-"
+  ],
+  "output_size_label": "枠外寸法",
+  "required_selection_values": {
+    "size_mode": [
+      "STANDARD",
+      "CUSTOM"
+    ]
+  }
+}

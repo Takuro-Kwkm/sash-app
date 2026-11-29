@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "state": "RUNTIME_UI_ADOPTED",
+  "product_id": "NATIVE_REGISTRY:LIXIL::グランデル2",
+  "formal_product_id": "FORMAL:LIXIL_GRANDEL2_NON_FIRE",
+  "human_decision": "IMPORTED_EXPLICIT_USER_SCOPE",
+  "product_master_mutations": 0,
+  "release": false,
+  "actions_executed": false
+}
