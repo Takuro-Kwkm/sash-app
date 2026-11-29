@@ -17,7 +17,8 @@
     "contracts/production/release-profiles/select-pg-r7.v1.json": "contracts/production/release-profiles/local/select-pg-r7.v1.json",
     "contracts/production/release-profiles/samosa-r7.v1.json": "contracts/production/release-profiles/local/samosa-r7.v1.json",
     "contracts/production/release-profiles/samosa-r9-adopted.v1.json": "contracts/production/release-profiles/local/samosa-r9-adopted.v1.json",
-    "contracts/production/release-profiles/doorremo-r5-g12.v1.json": "contracts/production/release-profiles/local/doorremo-r5-g12.v1.json"
+    "contracts/production/release-profiles/doorremo-r5-g12.v1.json": "contracts/production/release-profiles/local/doorremo-r5-g12.v1.json",
+    "contracts/production/release-profiles/grandel2-nonfire-r5.v1.json": "contracts/production/release-profiles/local/grandel2-nonfire-r5.v1.json"
   },
   "new_work_aliases": {},
   "profile_identities": {
@@ -72,11 +73,15 @@
     "contracts/production/release-profiles/doorremo-r5-g12.v1.json": {
       "product_id": "NATIVE_REGISTRY:YKK AP::ドアリモ玄関ドア 非防火",
       "scope": "DOORREMO_R5_G12_ADOPTED_RUNTIME_UI_PUBLICATION_20261103"
+    },
+    "contracts/production/release-profiles/grandel2-nonfire-r5.v1.json": {
+      "product_id": "NATIVE_REGISTRY:LIXIL::グランデル2",
+      "scope": "GRANDEL2_NON_FIRE_R5_ADOPTED_RUNTIME_PUBLICATION_20261129"
     }
   },
   "shared_contract": {
     "repository": "Takuro-Kwkm/product-ui-contracts",
-    "ref": "02f978f0fac0b444cbe1858cf19ebffd6b85eb0c",
+    "ref": "66caab541318c057a0504993d7094a8f66b20aed",
     "entry": "scripts/release-contract.py",
     "files": {
       "scripts/release-contract.py": "847989b310fbfde6e6ff92bf22ebf46b35154ba1649e98d195b0a65556e63df1",
@@ -96,7 +101,7 @@
       "harness/common_local_adoption.py": "d1bd91d4d19d5ac638e704521b56142597f59bfbeea2255639f0fce272ef22e9",
       "harness/common_adoption.py": "0d254439aefa965848bc0d412f1926d8bb97244e10c57c1e15f9826f44ef2acc",
       "harness/common_development.py": "75c18a106d3af806301b5ac5c628e6059589adaa27f8fef5a4a7d9ebb9a9adc7",
-      "harness/native_format_release.py": "9162e97a141cca02ac6ddba838d37f9b0ef27d161e0048a138e3ea3f89df2ed7",
+      "harness/native_format_release.py": "468f55ff15a12070e242a31854000e98b3182e01ed946cdd9c2b0cff0866fe68",
       "harness/common_preparation.py": "be269c01abba5dd8a36db1c44b1d082a53b0ec493921a96cc7379bf7f8520c57",
       "harness/application_ui_release.py": "758268f0fb908a2b6c9bec0dd767deb2d8087a49bfc11665a718c83ac163cf0b",
       "harness/ui_image_coverage.py": "a8093fc24b35b0de7115b0d377d64374b3419f5b74e247889515216f30fa0f6e",
@@ -115,13 +120,14 @@
     }
   },
   "native_file_overrides": {
-    "contracts/production/release-profiles.v1.json": "c0038357fa68cb68bc83c03e272681fee68178580cdf75b1d92a12d1760e3f4c",
+    "contracts/production/release-profiles.v1.json": "c2d2efabf82190c8a851f8ace4a799cd0f6697bc6e87ec6c91d9ed463c74970a",
     "contracts/production/current-architecture.json": "3aed09d66610e1476a79ef6f65252c0787376b26ecc02209d4aec8ef81179af4",
-    "contracts/production/validator-registry.v2.json": "e8d7cfd89d9c5f66f423b33fcbc77a3b4bca5f490cb52d33acd06ee8b7b41fe9",
-    "contracts/production/work-connections.v2.json": "10f5093b30ac5116803910787150201c879d819947001560038d74df995e16c0",
+    "contracts/production/validator-registry.v2.json": "5e1b7c79d914c758380ef1f0e22131eed595068808b9f47fdfd5c0c41d7e9e6e",
+    "contracts/production/work-connections.v2.json": "5a2555ca20f04fd4781a9d81d279f04890211f89159cd3dc61a3873ccb031fcd",
+    "scripts/build-composed-candidate-review-preview.mjs": "511fced722bd83477fc2751d7944b293c91416c117630c9631531597a4cc22da",
     "scripts/check-runtime-ui-sources.mjs": "99c8a61db421daac1c7494a986797abc1400a7b4434ea224b00cb09e1429173e",
     "scripts/prepare-deployment-static.mjs": "b4139849ea1d96baa1ae8f5311efda38d07c350a0de2a06bac370cbcc53a0376",
-    "scripts/production/compile-domain-projection.py": "47ecfc17e57fb1ec88a7eabc4ad338c352d520e3279b4d2eeddd6695ce3b357e",
+    "scripts/production/compile-domain-projection.py": "fa6a79a83974cffd53f04f37b2973fcbe90208644678a447ea7a3a582af367f3",
     "scripts/production/domain-runtime-candidate.py": "05fe616d432bd2838cd211e2725b62b52ceed6d4c52c7cf3807068d97fc93b18",
     "scripts/production/instruction-scope.py": "0f9dba3d5ee8f5b4e3c6fd276b79639745e33a5225b9243a7f26b05e53f579c8",
     "scripts/production/new-product-environment-scope.py": "aa000d352054d869241d29457ba41df62fe47dbb395da9d6d52573d763206e18",
@@ -132,27 +138,29 @@
     "scripts/production/sheet-package-formal.py": "6b77de06b96dc405837d759ae9bc9c6d846954f6ba6734437a95e9f6a9ac081b",
     "scripts/production/unpack-build-authority.py": "3eb0ea31b05bb06cfa1f320aa87209a74b80287b4d184db7711614dd07a77a62",
     "scripts/production/validate-domain-runtime-connection.py": "91df5fa8c42af5dd50fbbc6d1d0be58b1b5457eeb4d59430e925127e274ca241",
-    "scripts/production/validate-domain-runtime-projection.mjs": "ee5ae39ac71d210cc1ddc0685cda60a99a91da657be7df0c8dce58df6de8ea01",
+    "scripts/production/validate-domain-runtime-projection.mjs": "c7ebbcab8d3497bdbc2da586681b16729adb852f8604dd9e299c92a37367b1c5",
     "scripts/production/validate-sheet-package-connection.py": "4956d9e864263b0bf181c54a65f1190f5df5495ab15d8ef189a225e361cd512e",
     "scripts/vercel-rest-deploy.mjs": "ea0c1febeef5a6c80501988628886ea762cff8163bfd199d3cf8584949af9c7a",
     "src/catalog/runtime-master/app-runtime-integration-registry.mjs": "6174897aca7e6560695b512e0787d7e00b147b712abcfb3e1369ae49da5807c9",
-    "src/catalog/runtime-master/candidate-runtime-registry.mjs": "6977776677ded397321ff7cc6f99bc45d15eb18e676453f3069c620597d45372",
-    "src/catalog/runtime-master/composed-product-runtime-adapter.mjs": "6b1ab4b7ff79089943991011834db9969da6722deff077f16d40f78e004b9786",
-    "src/catalog/runtime-master/declared-selection-views.mjs": "a6440d1f1904d0a3d3894af722efafd6606020e3d8e223da0468e64866d9bbe0",
+    "src/catalog/runtime-master/candidate-runtime-registry.mjs": "544baa0605f342fbbd40fb36bab5238d7acd36c21324dd606518cd82361161e8",
+    "src/catalog/runtime-master/composed-product-runtime-adapter.mjs": "e8be35849a4e77d8d714fcb0c30373c4575dd4f3d65d81999306cef3bd7d9f9f",
+    "src/catalog/runtime-master/declared-selection-views.mjs": "a5e18b7e6af524c2da7e5509eeab3bf45c54aeaa31c04df54abaa5e50f5e6b13",
     "src/catalog/runtime-master/declared-window-flow.mjs": "68166e3844e00a0655bac9959b0feab33ee5466b2412a2110110cb7782fe1816",
     "src/catalog/runtime-master/formal-composed-runtime-registry.json": "59e272473f27cece4ff107bda56be634e2f9480734eff3f6f56eb3a8a5ca359f",
-    "src/catalog/runtime-master/formal-composed-runtime-registry.mjs": "3fa03677ada4faa6b3fb5944942fe5b7799b1068466ca1f6b8fad04f1282c642",
+    "src/catalog/runtime-master/formal-composed-runtime-registry.mjs": "2a497644fc87009e09156ac44a897400c1b60effd775bbc207f3a08df40fd5f4",
     "src/catalog/runtime-master/new-construction-sash-runtime-ui-contract.mjs": "744edfe6c95173968b9a8d0cd290c7abd7882eba80efeba0f84e9b77091d8804",
-    "src/catalog/runtime-master/runtime-app-bridge.mjs": "24ad88ea92bd529f271821ec9bda1a6513609650b8d39ad25f529a95358929ab",
+    "src/catalog/runtime-master/runtime-app-bridge.mjs": "4dca9f35b63f710413a8b81655b297fdca20ceecda52b058ed3a44373cee0a78",
     "src/catalog/runtime-master/runtime-master-registry.mjs": "02ce25a46fac733d184b35834d427321ff56cbd1118017bad68f638070f9c56d",
     "src/estimate-output/model.mjs": "c4acd8b4732e79270f4e10d7226b40216070a74b10a7d23f9d4ca28bf71ff0cd",
+    "src/estimate-output/xlsx-renderer.mjs": "db0ea6ed61f851fc4b430f7222e98acfd01d88f522cc845f4f2c71992aff1dda",
     "src/server/candidate-runtime-preview.mjs": "0f478ecfa453591cc781cd3775aadd94ebf3e6c441a7a8740ee7a1212876bb42",
     "src/server/recovery-app.mjs": "b5be78b62b8a42139b70b6b55556f73a18fbe453808989767d70e1221b70cde1",
-    "src/ui/web/product-configuration-editor.mjs": "eebec104a2144db88ea346fa5fe97f1d5b8f83468451e9a3c553908190e9829c",
+    "src/ui/web/product-configuration-editor.mjs": "538f7fd11c18e044517e5096c85bef94f6c3c2a075f77729d9336a368cac75c8",
     "src/ui/web/styles.css": "34ba97dcdd256966911169716a56dfbc750e0287dff7e7cef80a3409c1c2d080",
     "src/ui/web/work-management.css": "486cb00b2862739e365381e53835a0667bb9f324dff617f7893da71790ac123e",
     "src/work-management/domain.mjs": "31d3d7f23584fc173a1e5ffac7c7f63eb7e533a5da2237f62ef9befcaabc7ff1",
     "test/101-native-sheets-connection.test.mjs": "e7a0d15aaa0b0126db67134a41093681435ff623709a8dee6a6bd633ca2faa8c",
+    "test/74-estimate-output.test.mjs": "2870602fb2e55c62d9f50d55fe71ccfcfc907061b1a51034e2f859fcd3c48818",
     "test/browser/declared-sales-runtime-browser-qa.mjs": "1089e39c7dff55bbc9121ad9886a1e7e58fcd6e38c0212e6cebce073be636467",
     "test/formal-composed-runtime-integration.test.mjs": "d34f7b21440040e25e10e693fe76eacd036e772dfc72cf5f7319abc555451578",
     ".gitignore": "9b816242310e827009a431f1c7059d18ef7e8aeb0c422bbb179fc5c803d73d2b",
@@ -168,7 +176,7 @@
     "vercel.json": "ea5690d685934d1866062e2419fc8fdf9ff300f7171ef625ca4f2fc9e2ecfd02",
     "contracts/production/product-master-build-profile.native-v16.json": "1eb366f977ea6eb1d17e2ee8e980cf5d1b08b74ecf804c25de7b793225640e7c",
     "scripts/production/product-conditions-scope.py": "1f0747574738df24dd94c76aeb25ca4b6b09ff197b391de670ddaa6906caab1b",
-    "contracts/production/released-runtime-packages.v1.json": "e02c1c7d4b0e4d132f557dc601a46734b16a041ad4399d6aefe19214b689b3cc",
+    "contracts/production/released-runtime-packages.v1.json": "763318b95f3e4692af40dfdc2cb15562044d9032a9dec84ffb5af4a1077263b6",
     "scripts/production/private-runtime-readback.py": "c75161848ec62f41b691e7e992042e5c43ea59f2742beb93dfbd09bf053106a7",
     "scripts/production/private-runtime-ui-adoption.py": "5a28e5e1a553a2179155a4b3a5305187e595d6cd2d01ae8cf09135f89cdfd1e6",
     "scripts/production/validate-private-runtime-ui-adoption.mjs": "6db1a35454c002aca43aba623347796e1ad52eaa5f10e385e007f1f7649f6864",
@@ -177,6 +185,8 @@
     "test/108-row-table-normal-runtime.test.mjs": "b8064be229686f0b1d9565ad06bbd70ada5437825d0ebf73563b0cf1a28b699b",
     "test/109-row-table-release-connection.test.mjs": "8a48cca88cef87352b3861b85229c9fdc215bc46a286d055da54662cee37c252",
     "test/browser/row-table-business-browser-qa.mjs": "b98dabc53407a5ffa4fc424e5ae7550186edea1494fcf23238556aa70ec4015e",
-    "scripts/production/release-private-runtime-files.mjs": "63895608db159bc1aeb0125c2d061f42465e8fed59da65b181179eb638db0150"
+    "scripts/production/prepare-adopted-runtime-release.py": "5255e96ee62a466c644a9107f95b4f75e2598c2dd4ec4ac056fc1064f01a21f9",
+    "scripts/production/release-private-runtime-files.mjs": "63895608db159bc1aeb0125c2d061f42465e8fed59da65b181179eb638db0150",
+    "src/catalog/runtime-master/declared-choice-visuals.mjs": "28ceaa726c5a970afcc9dc7bdc19d9a057da727675f2a315f03c3defb05c8c56"
   }
 }

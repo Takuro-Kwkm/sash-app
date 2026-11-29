@@ -115,6 +115,63 @@
       "adoption_result_sha256": "9e24956d8d4b6dba67a1fe2bcfaae0f5122e079b02c04f75a16d0bd8e21356db",
       "product_master_mutations": 0,
       "publication_requires_native_release_gate": true
+    },
+    {
+      "id": "GRANDEL2_NON_FIRE_R5_XLSX_RUNTIME_20261111",
+      "product_id": "FORMAL:LIXIL_GRANDEL2_NON_FIRE",
+      "native_product_id": "NATIVE_REGISTRY:LIXIL::グランデル2",
+      "root": "src/catalog/runtime-release-data/grandel2-nonfire-r5",
+      "files": {
+        "candidates/module.json": {
+          "bytes": 1689741,
+          "sha256": "f8aa0344bce4751c2667efcab3554804babbbc03fb6485b9a25a64e08ac926c4"
+        },
+        "review/authorization.json": {
+          "bytes": 755,
+          "sha256": "9cebf4891dfe51bd7780ff11fb79d647d126c6ad18bf3477087291ea5238e8af"
+        },
+        "review/candidate-index.json": {
+          "bytes": 28016,
+          "sha256": "5ff319e66ca811cadbefff9db187417c037d185dca734ca5caf310caa9312df6"
+        },
+        "review/human-source.json": {
+          "bytes": 502,
+          "sha256": "78fb0ebd750c0938eb4f65093452ee76eece25c4434784de37b9b25eed347e71"
+        },
+        "review/review.json": {
+          "bytes": 1908,
+          "sha256": "fa6a79e0bca4d85e88091172e8714f57a2e110486b62a9e2a8d40d614af57ca5"
+        },
+        "runtime_index.json": {
+          "bytes": 29153,
+          "sha256": "ab41e2ac93646fd566482585187a495f33657f0ce03a41fd4ef43836a066098a"
+        },
+        "sources/UI_STANDARD_v2.1.docx": {
+          "bytes": 1328723,
+          "sha256": "e14b802dd96c1b90ea39809137ea03824878db2b7c07aa058657f3603a928e9a"
+        }
+      },
+      "sourceReferences": {
+        "sources/PRODUCT_MASTER.json": {
+          "schema": "ADOPTED_FORMAL_SOURCE_REFERENCE_V1",
+          "role": "FORMAL_PRODUCT_MASTER",
+          "sha256": "5809e4cc6f73b07eee2e467fa242c577d45b65836f50079ecb462c902dddc76c",
+          "bytes": 1691682,
+          "file_id": "1wIjeOTNHnpAw-BIp6jlOCN-hGujojrVE",
+          "verification": "INSPECT_COMPLETED_NATIVE_ADOPTION_SOURCE_BYTES",
+          "adoption_work_id": "GRANDEL2-R5-XLSX-RUNTIME-UI-ADOPTION-20261111"
+        }
+      },
+      "index": {
+        "path": "runtime_index.json",
+        "sha256": "ab41e2ac93646fd566482585187a495f33657f0ce03a41fd4ef43836a066098a",
+        "manifestFileId": "158cOX1uW5RurJx8-pCBkN1xYigLI6Po4",
+        "packageFileId": "1289IBkVZpU3DxZ9CLnJF2AK8eZG39kKr"
+      },
+      "adoption_work_id": "GRANDEL2-R5-XLSX-RUNTIME-UI-ADOPTION-20261111",
+      "adoption_result_sha256": "3151ed26ce6aa861b12ad643b31a6ba0ee0b8663864a310558cb4d551073771b",
+      "product_master_mutations": 0,
+      "publication_requires_native_release_gate": true
     }
   ]
 }
