@@ -81,7 +81,7 @@
   },
   "shared_contract": {
     "repository": "Takuro-Kwkm/product-ui-contracts",
-    "ref": "66caab541318c057a0504993d7094a8f66b20aed",
+    "ref": "6ef17492840ab76b57a11749b1748ddfa8e68f1d",
     "entry": "scripts/release-contract.py",
     "files": {
       "scripts/release-contract.py": "847989b310fbfde6e6ff92bf22ebf46b35154ba1649e98d195b0a65556e63df1",
@@ -92,7 +92,7 @@
       "scripts/release-provider-host.mjs": "bd3bd712679de2777a27f92558c161d0d2eedab97d59a8ba6ab463fb5f54c712",
       "scripts/release-lifecycle-cli.mjs": "e1915c7b0c34cd9b79c62c1c6ae5e3f5d29aa18229085693d7b4b45eef274709",
       "scripts/release-connected-host.mjs": "16a405814a116001b827b51cabaae98c8818a57bd076026f22c35f4a2f22009e",
-      "scripts/release-connected-io.mjs": "4004f67e53fc1b25fe509d8a1cd93cf2a0aaf98554f919e7d0318ea8143c2c76",
+      "scripts/release-connected-io.mjs": "93e76f59c77218d2f1d3ab0fc0705da8ab3370075f10fa9a8b008cb9b52c768e",
       "harness/release.py": "4e3bc9e89656ac36d12d3c189abb2f512b1464445f18c073af1c56c1e4abb162",
       "harness/release_admission.py": "469ace839d83ef37d7fc4301b70ab5eb102545803c0629a3a432cf1f5f6defd7",
       "harness/release_publication.py": "259bdb451ce8ef6a8bbcdfdd8956379a4c744a0f0bdfa27e5c59d8f0329d7a76",
