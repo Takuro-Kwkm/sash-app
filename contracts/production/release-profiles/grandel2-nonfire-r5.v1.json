@@ -2713,7 +2713,7 @@
     "scripts/production/order5-batch2-scope.py": "3cc2ae1d7a7b6dc510a4ab34894eafc8df162abe311944a2f34502d8284d1c4a",
     "scripts/production/order5-batch3-scope.py": "db6c9bdfc02ff6cfa9c63584c543d972d9ccc148aa1b6c96f14c3b0e005e7736",
     "scripts/production/patch-native-xlsx-cells.py": "d671ab40a269b5ba9a77c0022e3aae1119d70ec196b8ab9ca4637ef6ffc24653",
-    "scripts/production/prepare-adopted-runtime-release.py": "5255e96ee62a466c644a9107f95b4f75e2598c2dd4ec4ac056fc1064f01a21f9",
+    "scripts/production/prepare-adopted-runtime-release.py": "9fbb9f47ef1f2826418a7edb87c00f4d94e595cda4b079cd23d1e50741408982",
     "scripts/production/prepare-catalog-change-audit.py": "ffe0e31b675a205386fbb0e5dc2940fde73478e1ceeb03ea9c4515ec19cdd995",
     "scripts/production/prepare-domain-runtime-candidate.py": "c18334d356a60f2ea06cdd9c1fd5b6ffcf9f48915051495c01db30ed039043c3",
     "scripts/production/prepare-ew.py": "6d1497c7e48650cf32d7106972270b7c9e6a14d9a080fb53a29cc651a9014e4c",

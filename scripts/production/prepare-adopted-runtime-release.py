@@ -60,7 +60,7 @@ def prepare_private(shared, reference, spec, state, result, contract, output):
            'product_id':result['product_id'],'qa_ready':'PASS','formal_adopted':'PASS','app_integration_ready':'PASS',
            'native_adoption_result':reference['evidence']['adoption_result'],
            'native_adoption_work':{'root':reference['root'],'work':reference['work'],'spec':reference['spec']},
-           'master':master,'master_receipt':contract['inputs']['preview_completion'],
+           'master':master,'original_stage09_completion':contract['inputs']['preview_completion'],
            'native_formal_runtime_readback':reference['evidence']['formal_readback'],
            'original_user_review':contract['inputs']['source_user_review'],
            'original_user_authorization':contract['authorization'],

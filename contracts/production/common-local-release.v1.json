@@ -185,7 +185,7 @@
     "test/108-row-table-normal-runtime.test.mjs": "b8064be229686f0b1d9565ad06bbd70ada5437825d0ebf73563b0cf1a28b699b",
     "test/109-row-table-release-connection.test.mjs": "8a48cca88cef87352b3861b85229c9fdc215bc46a286d055da54662cee37c252",
     "test/browser/row-table-business-browser-qa.mjs": "b98dabc53407a5ffa4fc424e5ae7550186edea1494fcf23238556aa70ec4015e",
-    "scripts/production/prepare-adopted-runtime-release.py": "5255e96ee62a466c644a9107f95b4f75e2598c2dd4ec4ac056fc1064f01a21f9",
+    "scripts/production/prepare-adopted-runtime-release.py": "9fbb9f47ef1f2826418a7edb87c00f4d94e595cda4b079cd23d1e50741408982",
     "scripts/production/release-private-runtime-files.mjs": "63895608db159bc1aeb0125c2d061f42465e8fed59da65b181179eb638db0150",
     "src/catalog/runtime-master/declared-choice-visuals.mjs": "28ceaa726c5a970afcc9dc7bdc19d9a057da727675f2a315f03c3defb05c8c56"
   }
