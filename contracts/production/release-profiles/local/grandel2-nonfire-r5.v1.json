@@ -1,0 +1,18 @@
+{
+  "schema": "NATIVE_LOCAL_RELEASE_REFERENCE_V1",
+  "repository": "Takuro-Kwkm/sash-app",
+  "shared_contract": {
+    "repository": "Takuro-Kwkm/product-ui-contracts",
+    "ref": "6ef17492840ab76b57a11749b1748ddfa8e68f1d"
+  },
+  "local_qa_release_policy": {
+    "schema": "COMMON_NATIVE_LOCAL_RELEASE_V1",
+    "actions_dispatch_authority": false,
+    "retained_profile": {
+      "path": "contracts/production/release-profiles/grandel2-nonfire-r5.v1.json",
+      "sha256": "fd4d939c3b680f0781e328a3658f53747b947f52ff9e041a66d50eff01ea6e85"
+    },
+    "product_id": "NATIVE_REGISTRY:LIXIL::グランデル2",
+    "scope": "GRANDEL2_NON_FIRE_R5_ADOPTED_RUNTIME_PUBLICATION_20261129"
+  }
+}

@@ -790,17 +790,10 @@
         "グランデル2"
       ],
       "repository": "Takuro-Kwkm/sash-app",
-      "connection_state": "ADAPTER_PENDING",
+      "connection_state": "CONNECTED",
       "current_formal_version": "v0.5-R1-F1-20261106",
       "formal_registry_selector": "LIXIL::グランデル2",
-      "safe_failure": {
-        "state": "FAIL_CLOSED",
-        "code": "NATIVE_ADAPTER_UNAVAILABLE",
-        "writes": 0,
-        "fallback": false,
-        "next_action": "Registry-only product: bind a native adapter successor before mutation"
-      },
-      "native_adapter": "scripts/production/formal-reconnect.py",
+      "native_adapter": "scripts/production/prepare-adopted-runtime-release.py",
       "adapters": {
         "ProductMaster": "scripts/production/formal-reconnect.py"
       },
@@ -818,7 +811,13 @@
       "runtime_ui_adoption_profile": {
         "path": "contracts/production/runtime-adoptions/grandel2-nonfire-r5.profile.json",
         "sha256": "be726fd11def518a47661537ce502c2667d6de0ed14eb93e6a502a639994666c"
-      }
+      },
+      "validators": [
+        "scripts/production/validate-private-runtime-ui-adoption.mjs"
+      ],
+      "connection_scope": "INSPECT_ADOPTED_PRIVATE_RUNTIME_AND_RELEASE",
+      "default_gate": "RUNTIME_UI_ADOPTED",
+      "release_profile": "contracts/production/release-profiles/local/grandel2-nonfire-r5.v1.json"
     },
     {
       "product_id": "NATIVE_REGISTRY:LIXIL::店舗・汎用ドア・引戸",
