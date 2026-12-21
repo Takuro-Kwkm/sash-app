@@ -29,8 +29,8 @@
     "policy": "Acquire fresh Current HEAD and content; freeze that observation into the Work separately from consumer implementation adoption"
   },
   "new_product_build_profile": {
-    "path": "contracts/production/product-master-build-profile.native-v16.json",
-    "sha256": "1eb366f977ea6eb1d17e2ee8e980cf5d1b08b74ecf804c25de7b793225640e7c",
+    "path": "contracts/production/product-master-build-profile.text-v17.json",
+    "sha256": "ced8fdbeb0fa50308ac512c01c96f4e978999feb72522b1877f6a91d22131b41",
     "profile_id": "sash-new-product-master-v1"
   },
   "isolated_build_authority": {
