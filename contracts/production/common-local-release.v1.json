@@ -18,7 +18,8 @@
     "contracts/production/release-profiles/samosa-r7.v1.json": "contracts/production/release-profiles/local/samosa-r7.v1.json",
     "contracts/production/release-profiles/samosa-r9-adopted.v1.json": "contracts/production/release-profiles/local/samosa-r9-adopted.v1.json",
     "contracts/production/release-profiles/doorremo-r5-g12.v1.json": "contracts/production/release-profiles/local/doorremo-r5-g12.v1.json",
-    "contracts/production/release-profiles/grandel2-nonfire-r5.v1.json": "contracts/production/release-profiles/local/grandel2-nonfire-r5.v1.json"
+    "contracts/production/release-profiles/grandel2-nonfire-r5.v1.json": "contracts/production/release-profiles/local/grandel2-nonfire-r5.v1.json",
+    "contracts/production/release-profiles/request-output-20261228.v1.json": "contracts/production/release-profiles/local/request-output-20261228.v1.json"
   },
   "new_work_aliases": {},
   "profile_identities": {
@@ -77,6 +78,10 @@
     "contracts/production/release-profiles/grandel2-nonfire-r5.v1.json": {
       "product_id": "NATIVE_REGISTRY:LIXIL::グランデル2",
       "scope": "GRANDEL2_NON_FIRE_R5_ADOPTED_RUNTIME_PUBLICATION_20261129"
+    },
+    "contracts/production/release-profiles/request-output-20261228.v1.json": {
+      "product_id": "SASH_REQUEST_DOCUMENT",
+      "scope": "SASH_REQUEST_IMAGES_AUTHORED_NOTES_20261228_V1"
     }
   },
   "shared_contract": {
@@ -120,7 +125,7 @@
     }
   },
   "native_file_overrides": {
-    "contracts/production/release-profiles.v1.json": "c2d2efabf82190c8a851f8ace4a799cd0f6697bc6e87ec6c91d9ed463c74970a",
+    "contracts/production/release-profiles.v1.json": "558b9341bb6b54284f0a545912eba81093aead17417d589ff5987133e9eb8ff4",
     "contracts/production/current-architecture.json": "9668bbd8b8c4dd43528fc7140689f1d3cb4424124805a50ca6345c57f78f1b09",
     "contracts/production/validator-registry.v2.json": "5e1b7c79d914c758380ef1f0e22131eed595068808b9f47fdfd5c0c41d7e9e6e",
     "contracts/production/work-connections.v2.json": "8b1ac73ce83d9c0e572bb78c7242044f2c3d701b36dd4a2727596e700dd77f6c",
@@ -151,10 +156,10 @@
     "src/catalog/runtime-master/new-construction-sash-runtime-ui-contract.mjs": "744edfe6c95173968b9a8d0cd290c7abd7882eba80efeba0f84e9b77091d8804",
     "src/catalog/runtime-master/runtime-app-bridge.mjs": "4dca9f35b63f710413a8b81655b297fdca20ceecda52b058ed3a44373cee0a78",
     "src/catalog/runtime-master/runtime-master-registry.mjs": "02ce25a46fac733d184b35834d427321ff56cbd1118017bad68f638070f9c56d",
-    "src/estimate-output/model.mjs": "c4acd8b4732e79270f4e10d7226b40216070a74b10a7d23f9d4ca28bf71ff0cd",
-    "src/estimate-output/xlsx-renderer.mjs": "db0ea6ed61f851fc4b430f7222e98acfd01d88f522cc845f4f2c71992aff1dda",
+    "src/estimate-output/model.mjs": "29cab309f71dcb87ce93d2c2e1ebf66989f535294df2002ae0352607e628c0bb",
+    "src/estimate-output/xlsx-renderer.mjs": "d7b7e7e6b9d6c501ae2e16143c29fe386be03fe7869ffa8e5228fb8b129abc48",
     "src/server/candidate-runtime-preview.mjs": "0f478ecfa453591cc781cd3775aadd94ebf3e6c441a7a8740ee7a1212876bb42",
-    "src/server/recovery-app.mjs": "b5be78b62b8a42139b70b6b55556f73a18fbe453808989767d70e1221b70cde1",
+    "src/server/recovery-app.mjs": "43fb14cba314f1f41673d5a3ec71f25e4605ee950e6cac8f7c94ede12a48375b",
     "src/ui/web/product-configuration-editor.mjs": "538f7fd11c18e044517e5096c85bef94f6c3c2a075f77729d9336a368cac75c8",
     "src/ui/web/styles.css": "34ba97dcdd256966911169716a56dfbc750e0287dff7e7cef80a3409c1c2d080",
     "src/ui/web/work-management.css": "486cb00b2862739e365381e53835a0667bb9f324dff617f7893da71790ac123e",
@@ -172,6 +177,7 @@
     "src/catalog/runtime-master/global-window-selection-flow-engine.mjs": "4aaa70768c13129f412478926bbc800f8b72c8eec90a0febf59fc72c86833a21",
     "src/catalog/runtime-master/runtime-condition.mjs": "ae5e442f90b5f7007ff8ea6fed46a0d7ce2937afbf5570f9fefefa2b113cdb8e",
     "src/catalog/selector.mjs": "28974cd66ae488e22bb9ee04aac9a604b0a671361fe24a26399e7982768f42d5",
+    "src/ui/web/estimate-output-integration.mjs": "7de0d8d5d9242f8168a92ba9c2333fdf660b8629a8751cd6b8f759247df222ac",
     "test/74-new-construction-ui-v16.test.mjs": "170e193f7a79a0bc3d9419b0b00dcdbb6fd2a99c5c0e95f28a97c699ec6fadd7",
     "vercel.json": "ea5690d685934d1866062e2419fc8fdf9ff300f7171ef625ca4f2fc9e2ecfd02",
     "contracts/production/product-master-build-profile.native-v16.json": "1eb366f977ea6eb1d17e2ee8e980cf5d1b08b74ecf804c25de7b793225640e7c",

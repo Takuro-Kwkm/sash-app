@@ -1,4 +1,4 @@
-import { estimateOutputFileStem, outputStateLabel } from './model.mjs';
+import { authoredRequestFields, estimateOutputFileStem, outputStateLabel } from './model.mjs';
 
 const encoder=new TextEncoder();
 const xml=(value)=>String(value??'').replace(/[&<>"']/g,(character)=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':'&quot;',"'":'&apos;'})[character]);
@@ -70,14 +70,14 @@ function wrappedLineCount(value,width){
   },0);
 }
 
-function buildWorkbookParts(model){
+function buildWorkbookParts(model,{requestForm=false}={}){
   const shared=[];const index=new Map();
   const sharedIndex=(value)=>{
     const key=String(value??'');
     if(!index.has(key)){index.set(key,shared.length);shared.push(key);}
     return index.get(key);
   };
-  const headers=['No.','階数','部屋 / 位置','メーカー','シリーズ','窓・ドア種類','主要仕様','サイズ','出力状態','金額','Runtime Package','Runtime Identity','Validation','Source Mode','確認事項'];
+  const headers=['No.','階数','部屋 / 位置','メーカー','シリーズ','窓・ドア種類','主要仕様','サイズ','出力状態','金額','Runtime Package','Runtime Identity','Validation','Source Mode',requestForm?'ご要望':'確認事項'];
   const widths=[7,10,24,18,22,22,60,28,16,14,28,48,24,28,48];
   const rows=[headers,...model.rows.map((row)=>[
     row.opening_no,
@@ -88,13 +88,13 @@ function buildWorkbookParts(model){
     row.opening_type??'',
     row.major_specifications??'',
     row.size??'',
-    outputStateLabel(row.state),
+    requestForm&&row.state==='NEEDS_CONFIRMATION'?(Number.isFinite(row.price)?'':'金額未確定'):outputStateLabel(row.state),
     row.price,
     row.audit?.package_version??'',
     row.audit?.runtime_manifest_identity??'',
     row.audit?.validation_state??'',
     row.audit?.source_mode??'',
-    (row.issues??[]).map(issue=>issue.message).join(' / '),
+    requestForm?authoredRequestFields(row).map(([label,value])=>label==='ご要望'?value:label+'　'+value).join('\n'):(row.issues??[]).map(issue=>issue.message).join(' / '),
   ])];
 
   const rowXml=rows.map((row,rowIndex)=>{
@@ -118,8 +118,8 @@ function buildWorkbookParts(model){
   return {sheet,sharedStrings};
 }
 
-export function createEstimateXlsxBytes(model){
-  const {sheet,sharedStrings}=buildWorkbookParts(model);
+export function createEstimateXlsxBytes(model,options){
+  const {sheet,sharedStrings}=buildWorkbookParts(model,options);
   const entries=[
     {name:'[Content_Types].xml',data:`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/worksheets/sheet1.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/><Override PartName="/xl/sharedStrings.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sharedStrings+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/></Types>`},
     {name:'_rels/.rels',data:`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/></Relationships>`},
@@ -132,8 +132,8 @@ export function createEstimateXlsxBytes(model){
   return createStoredZip(entries);
 }
 
-export function createEstimateXlsxBlob(model){
-  return new Blob([createEstimateXlsxBytes(model)],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'});
+export function createEstimateXlsxBlob(model,options){
+  return new Blob([createEstimateXlsxBytes(model,options)],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'});
 }
 
 export function estimateXlsxFileName(model){return `${estimateOutputFileStem(model)}.xlsx`;}

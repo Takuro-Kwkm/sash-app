@@ -1,5 +1,7 @@
-import { createEstimateOutputModel, outputStateLabel } from '/estimate-output/model.mjs';
-import { createEstimatePdfBlob, estimatePdfFileName } from '/estimate-output/pdf-renderer.mjs';
+import { mountRequest, jpegPages } from '/estimate-output/request-sheet.mjs';
+import { requestFromModel } from '/estimate-output/request-model.mjs';
+import { createEstimateOutputModel } from '/estimate-output/model.mjs';
+import { buildPdfFromJpegPages, estimatePdfFileName } from '/estimate-output/pdf-renderer.mjs';
 import { createEstimateXlsxBlob, estimateXlsxFileName } from '/estimate-output/xlsx-renderer.mjs';
 
 const esc=(value)=>String(value??'').replace(/[&<>"']/g,(character)=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':'&quot;',"'":"&#39;"})[character]);
@@ -31,19 +33,25 @@ function renderOutput(route){
   const model=modelFor(route);const main=document.querySelector('#appMain');if(!main)return;
   const header=document.querySelector('#headerContext');if(header)header.textContent='見積出力';
   main.innerHTML=outputMarkup(model);
+  const sheet=mountRequest(main.querySelector('[data-estimate-document]'),requestFromModel(model));
+  const reportFailure=()=>{main.querySelector('[role="alert"]').textContent='帳票を出力できませんでした。画像を読み込んでから再度お試しください。';};
   document.querySelector('#estimateOutputBack')?.addEventListener('click',(event)=>{event.preventDefault();const url=new URL(location.href);url.searchParams.delete('estimateOutput');history.replaceState({},'',url.pathname);window.dispatchEvent(new PopStateEvent('popstate'));});
-  document.querySelector('#estimateOutputPdf')?.addEventListener('click',()=>saveBlob(createEstimatePdfBlob(model),estimatePdfFileName(model)));
-  document.querySelector('#estimateOutputExcel')?.addEventListener('click',()=>saveBlob(createEstimateXlsxBlob(model),estimateXlsxFileName(model)));
-  document.querySelector('#estimateOutputPrint')?.addEventListener('click',()=>window.print());
+  document.querySelector('#estimateOutputPdf')?.addEventListener('click',async(event)=>{
+    const button=event.currentTarget;
+    button.disabled=true;
+    try{
+      const pages=await jpegPages(sheet.pages);
+      if(button.isConnected)saveBlob(new Blob([buildPdfFromJpegPages(pages)],{type:'application/pdf'}),estimatePdfFileName(model));
+    }catch{reportFailure();}finally{button.disabled=false;}
+  });
+  document.querySelector('#estimateOutputExcel')?.addEventListener('click',()=>saveBlob(createEstimateXlsxBlob(model,{requestForm:true}),estimateXlsxFileName(model)));
+  document.querySelector('#estimateOutputPrint')?.addEventListener('click',()=>sheet.print().catch(reportFailure));
 }
 
 function outputMarkup(model){
   return `<div class="breadcrumbs"><a href="${esc(location.pathname)}" id="estimateOutputBack">見積へ戻る</a></div>
   <div class="page-heading estimate-output-heading"><div><div class="eyebrow">商品仕様見積依頼書</div><h1>見積出力</h1><p class="lead">${show(model.project.project_name)} · 見積 ${model.estimate.estimate_no} · Revision ${model.estimate.revision_no}</p></div><div class="button-row estimate-output-actions"><button class="button" id="estimateOutputPrint">印刷</button><button class="button" id="estimateOutputExcel">Excel</button><button class="button primary" id="estimateOutputPdf">PDF</button></div></div>
-  <div class="notice ${model.state==='COMPLETE'?'success':'warning'}"><strong>出力前確認: ${esc(outputStateLabel(model.state))}</strong><p>金額未保持の場合は0円を補わず、要確認として出力します。</p></div>
-  <section class="card"><dl class="detail-grid"><div><dt>依頼会社</dt><dd>${show(model.project.request_company)}</dd></div><div><dt>依頼会社担当</dt><dd>${show(model.project.request_company_contact)}</dd></div><div><dt>営業担当</dt><dd>${show(model.project.sales_person)}</dd></div><div><dt>施主名</dt><dd>${show(model.project.customer_name)}</dd></div><div class="span-2"><dt>住所</dt><dd>${show(model.project.address)}</dd></div></dl></section>
-  <section class="estimate-output-counts"><div><strong>${model.counts.total}</strong><span>全件</span></div><div><strong>${model.counts.complete}</strong><span>完了</span></div><div><strong>${model.counts.incomplete}</strong><span>未入力</span></div><div><strong>${model.counts.needs_confirmation}</strong><span>要確認</span></div><div><strong>${model.counts.invalid}</strong><span>無効</span></div></section>
-  <section class="summary-table-wrap estimate-output-table-wrap"><table class="estimate-summary"><thead><tr><th>No.</th><th>階数 / 部屋名 / 位置</th><th>メーカー / シリーズ</th><th>窓・ドア種類</th><th>主要仕様</th><th>サイズ</th><th>状態</th><th>監査情報</th></tr></thead><tbody>${model.rows.map((row)=>`<tr><td>${row.opening_no}</td><td><strong>${show(row.floor)}</strong><small>${show(row.room_name)} / ${show(row.location)}</small></td><td>${show(row.manufacturer)}<small>${show(row.series)}</small></td><td>${show(row.opening_type)}</td><td>${show(row.major_specifications)}</td><td>${show(row.size)}</td><td>${esc(outputStateLabel(row.state))}<small>${row.issues.map((issue)=>esc(issue.message)).join('<br>')}</small></td><td><small>${show(row.audit?.package_version)}<br>${show(row.audit?.validation_state)}<br>${show(row.audit?.source_mode)}</small></td></tr>`).join('')}</tbody></table></section>`;
+  <p role="alert"></p><div data-estimate-document></div>`;
 }
 
 function sync(){

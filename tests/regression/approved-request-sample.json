@@ -1,0 +1,504 @@
+{
+  "boundary": "Isolated browser local storage only. No live customer data or persistence.",
+  "photos": 3,
+  "colors": 5,
+  "db": {
+    "schema_version": "1.0",
+    "revision": 1,
+    "projects": [
+      {
+        "project_id": "P",
+        "project_name": "検証用の案件",
+        "status": "ACTIVE"
+      }
+    ],
+    "estimates": [
+      {
+        "project_id": "P",
+        "estimate_id": "E",
+        "estimate_no": 2,
+        "revision_no": 1,
+        "estimate_title": "再見積",
+        "status": "DRAFT"
+      }
+    ],
+    "openings": [
+      {
+        "opening_id": "A0",
+        "opening_no": 1,
+        "estimate_id": "E",
+        "sort_order": 0,
+        "room_name": "リビング",
+        "status": "COMPLETE",
+        "product_configuration_snapshot": {
+          "schema_version": "1.0",
+          "manufacturer": "LIXIL",
+          "series": "サーモスA",
+          "package_version": "v0.7-ui-candidate-8",
+          "runtime_manifest_identity": "1GEu9jyvy09YK3guh-0s-xVK0iR0koMO6",
+          "runtime_integrity_hash": "e141e4f188f13e5495a0339c9116a81cea4885d685b34ea572d72e157920a4dc",
+          "configuration": {
+            "product_class": "sash",
+            "manufacturer": "LIXIL",
+            "product_series": "サーモスA",
+            "window_type": "WT-SA-HIKICHIGAI",
+            "construction_module": "zairai",
+            "opening_class": "window",
+            "size_code": "06003",
+            "width": 640,
+            "height": 370,
+            "color_combination": "SA-COLOR-BLACK",
+            "exterior_color": "black",
+            "interior_color": "black",
+            "glass_category": "standard",
+            "glass_type": "low_e_clear",
+            "glass_spacer": "aluminum",
+            "size_mode": "STANDARD",
+            "standard_size": "06003:640:370:window",
+            "panel_count": "2",
+            "glazing_base": "LOW_E",
+            "glazing_appearance": "TRANSPARENT",
+            "glazing_performance": "CLEAR",
+            "glazing_gas": "AIR",
+            "quantity": 1
+          },
+          "confirmation_requests": [
+            {
+              "field": "handle_option",
+              "label": "ハンドルオプション",
+              "customer_visible": false,
+              "message": "ハンドルオプション：元マスターに表示・適用条件が未定義のため、必要時は積算へ確認。"
+            },
+            {
+              "field": "shutter_control",
+              "label": "シャッター操作部",
+              "customer_visible": false,
+              "message": "シャッター操作部：元マスターに表示・適用条件が未定義のため、必要時は積算へ確認。"
+            },
+            {
+              "field": "screen_size_class",
+              "label": "網戸サイズ区分",
+              "customer_visible": false,
+              "message": "網戸サイズ区分：元マスターに表示・適用条件が未定義のため、必要時は積算へ確認。"
+            },
+            {
+              "field": "glass_system",
+              "label": "ガラスシステム",
+              "customer_visible": false,
+              "message": "ガラスシステム：元マスターに表示・適用条件が未定義のため、必要時は積算へ確認。"
+            },
+            {
+              "field": "glass_detail",
+              "label": "ガラス詳細",
+              "customer_visible": false,
+              "message": "ガラス詳細：元マスターに表示・適用条件が未定義のため、必要時は積算へ確認。"
+            },
+            {
+              "field": "glass_appearance",
+              "label": "ガラス見え方",
+              "customer_visible": false,
+              "message": "ガラス見え方：元マスターに表示・適用条件が未定義のため、必要時は積算へ確認。"
+            },
+            {
+              "field": "glass_gas",
+              "label": "ガス",
+              "customer_visible": false,
+              "message": "ガス：元マスターに表示・適用条件が未定義のため、必要時は積算へ確認。"
+            },
+            {
+              "field": "glass_grid_type",
+              "label": "格子入りガラス格子種",
+              "customer_visible": false,
+              "message": "格子入りガラス格子種：元マスターに表示・適用条件が未定義のため、必要時は積算へ確認。"
+            },
+            {
+              "field": "glass_grid_color",
+              "label": "格子入りガラス格子色",
+              "customer_visible": false,
+              "message": "格子入りガラス格子色：元マスターに表示・適用条件が未定義のため、必要時は積算へ確認。"
+            },
+            {
+              "field": "remote_control_option",
+              "label": "リモコンオプション",
+              "customer_visible": false,
+              "message": "リモコンオプション：元マスターに表示・適用条件が未定義のため、必要時は積算へ確認。"
+            },
+            {
+              "field": "home_device_option",
+              "label": "ホームデバイス",
+              "customer_visible": false,
+              "message": "ホームデバイス：元マスターに表示・適用条件が未定義のため、必要時は積算へ確認。"
+            },
+            {
+              "field": "smart_control_option",
+              "label": "スマート操作",
+              "customer_visible": false,
+              "message": "スマート操作：元マスターに表示・適用条件が未定義のため、必要時は積算へ確認。"
+            },
+            {
+              "field": "custom_option",
+              "label": "特注オプション",
+              "customer_visible": false,
+              "message": "特注オプション：元マスターに表示・適用条件が未定義のため、必要時は積算へ確認。"
+            },
+            {
+              "field": "glazing_base",
+              "code": "SOURCE_GLAZING_COMBINATION_CONFIRMATION",
+              "message": "ガラス構成・見え方・追加機能・中空層の組合せ可否と製作条件を見積システムで確認してください。",
+              "status": "ESTIMATE_CONFIRM_REQUIRED",
+              "confirmation_target": "積算・メーカー",
+              "selection": {
+                "size_mode": "STANDARD",
+                "standard_size": "06003:640:370:window",
+                "panel_count": "2",
+                "glazing_base": "LOW_E",
+                "glazing_appearance": "TRANSPARENT",
+                "glazing_performance": "CLEAR",
+                "glazing_gas": "AIR"
+              }
+            },
+            {
+              "kind": "USER_REQUIREMENT",
+              "field": "user_requirements",
+              "message": "ユーザーの要望：開口の左右に余白を残してください。"
+            },
+            {
+              "kind": "USER_REQUIREMENT",
+              "field": "special_specification_requested",
+              "message": "特別仕様について相談する希望があります。積算へ確認してください。"
+            },
+            {
+              "kind": "SYSTEM",
+              "field": "user_requirements",
+              "message": "自動確認テスト"
+            }
+          ],
+          "display_summary": [
+            {
+              "key": "window_type",
+              "label": "窓種類",
+              "value": "単体引違い窓",
+              "semantic_slot": "window_type"
+            },
+            {
+              "key": "construction_module",
+              "label": "工法モジュール",
+              "value": "在来",
+              "semantic_slot": "window_spec"
+            },
+            {
+              "key": "panel_count",
+              "label": "建数",
+              "value": "2枚建",
+              "semantic_slot": "size"
+            },
+            {
+              "key": "size_mode",
+              "label": "サイズ区分",
+              "value": "規格",
+              "semantic_slot": "size"
+            },
+            {
+              "key": "standard_size",
+              "label": "規格サイズ",
+              "value": "06003 ｜ W 640 × H 370",
+              "semantic_slot": "size"
+            },
+            {
+              "key": "color_combination",
+              "label": "カラー組合せ",
+              "value": "ブラック",
+              "semantic_slot": "finish_color"
+            },
+            {
+              "key": "exterior_color",
+              "label": "外観色",
+              "value": "ブラック",
+              "semantic_slot": "exterior_color"
+            },
+            {
+              "key": "interior_color",
+              "label": "内観色",
+              "value": "ブラック",
+              "semantic_slot": "interior_color"
+            },
+            {
+              "key": "glazing_base",
+              "label": "ガラス",
+              "value": "Low-E複層ガラス",
+              "semantic_slot": "glass_base"
+            },
+            {
+              "key": "glazing_appearance",
+              "label": "ガラス種",
+              "value": "透明",
+              "semantic_slot": "glass_type"
+            },
+            {
+              "key": "glazing_performance",
+              "label": "Low-Eガラス色・遮熱仕様",
+              "value": "クリア",
+              "semantic_slot": "glass_detail"
+            },
+            {
+              "key": "glass_spacer",
+              "label": "スペーサー",
+              "value": "アルミスペーサー",
+              "semantic_slot": "glass_spacer"
+            },
+            {
+              "key": "glazing_gas",
+              "label": "中空層",
+              "value": "乾燥空気",
+              "semantic_slot": "glass_air_layer"
+            }
+          ],
+          "validation_state": "VALID",
+          "source_mode": "CANONICAL_RUNTIME",
+          "product_id": "NATIVE_REGISTRY:LIXIL::サーモスA",
+          "product_source": "RUNTIME_MASTER",
+          "captured_at": "2026-12-27T07:40:21.349Z",
+          "user_requirements": {
+            "text": "開口の左右に余白を残してください。",
+            "special_specification_requested": true
+          }
+        },
+        "memo": "納品前に現場へ電話してください。"
+      },
+      {
+        "opening_id": "A1",
+        "opening_no": 2,
+        "estimate_id": "E",
+        "sort_order": 1,
+        "room_name": "リビング",
+        "status": "COMPLETE",
+        "product_configuration_snapshot": {
+          "schema_version": "1.0",
+          "manufacturer": "LIXIL",
+          "series": "EW",
+          "package_version": "v1.4",
+          "runtime_manifest_identity": "1J57G8UG_oJJ4dMgnCh6WsUx9e-tcjLvZ",
+          "runtime_integrity_hash": "e3c5976d46268cb9e670491e2256613330ab776c1fb0cc9e6ad5b8e65bb01199",
+          "configuration": {
+            "window_type": "WT-EW-TATE-SUBERI",
+            "window_spec": "SP-EW-TATE-T",
+            "handing": "L",
+            "size_mode": "STANDARD",
+            "size": "SIZE:WT-EW-TATE-SUBERI:SP-EW-TATE-T:02605:300x570",
+            "exterior_color": "EXT-EW-T",
+            "interior_color": "INT-EW-F",
+            "glass_base": "GL-EW-LOWE-PG",
+            "glass_spacer": "樹脂スペーサー",
+            "glass_air_layer": "アルゴン",
+            "frame_angle": "WITHOUT_ANGLE",
+            "installation_environment": "BATHROOM",
+            "quantity": 2
+          },
+          "display_summary": [
+            {
+              "key": "window_type",
+              "label": "窓種類",
+              "value": "縦すべり出し窓",
+              "semantic_slot": "window_type"
+            },
+            {
+              "key": "window_spec",
+              "label": "構成タイプ",
+              "value": "T",
+              "semantic_slot": "window_spec"
+            },
+            {
+              "key": "handing",
+              "label": "左右勝手",
+              "value": "左吊元（L）",
+              "semantic_slot": "handing"
+            },
+            {
+              "key": "frame_angle",
+              "label": "枠アングル",
+              "value": "アングル無",
+              "semantic_slot": "frame_angle"
+            },
+            {
+              "key": "size_mode",
+              "label": "サイズ区分",
+              "value": "規格",
+              "semantic_slot": "size_mode"
+            },
+            {
+              "key": "size",
+              "label": "規格サイズ",
+              "value": "02605 ｜ W 300 × H 570",
+              "semantic_slot": "size"
+            },
+            {
+              "key": "exterior_color",
+              "label": "外観色",
+              "value": "ブラック（T）",
+              "semantic_slot": "exterior_color"
+            },
+            {
+              "key": "interior_color",
+              "label": "内観色",
+              "value": "ピュアホワイト（F）",
+              "semantic_slot": "interior_color"
+            },
+            {
+              "key": "glass_base",
+              "label": "ガラス",
+              "value": "Low-E複層ガラス",
+              "semantic_slot": "glass_base"
+            },
+            {
+              "key": "glass_spacer",
+              "label": "スペーサー",
+              "value": "樹脂スペーサー",
+              "semantic_slot": "glass_spacer"
+            },
+            {
+              "key": "glass_air_layer",
+              "label": "中空層",
+              "value": "アルゴン",
+              "semantic_slot": "glass_air_layer"
+            },
+            {
+              "key": "installation_environment",
+              "label": "設置環境",
+              "value": "浴室",
+              "semantic_slot": "installation_environment"
+            }
+          ],
+          "validation_state": "VALID",
+          "source_mode": "CANONICAL_RUNTIME",
+          "product_id": "SER-LIX-EW",
+          "product_source": "RUNTIME_MASTER",
+          "captured_at": "2026-12-27T07:40:21.597Z",
+          "user_requirements": {
+            "text": "現場の北側から搬入してください。",
+            "special_specification_requested": false
+          }
+        }
+      },
+      {
+        "opening_id": "A2",
+        "opening_no": 3,
+        "estimate_id": "E",
+        "sort_order": 2,
+        "room_name": "リビング",
+        "status": "COMPLETE",
+        "product_configuration_snapshot": {
+          "schema_version": "1.0",
+          "manufacturer": "LIXIL",
+          "series": "インプラス",
+          "package_version": "v0.4-R3",
+          "runtime_manifest_identity": "1N1sQQM616oeuQm7kehqaz3EMQDrNzfhy",
+          "runtime_integrity_hash": "d408bd64237ba5d44f9ebbf3ab3c869e9b64864ff0da28609568718b881607d1",
+          "configuration": {
+            "manufacturer": "LIXIL",
+            "series": "インプラス",
+            "product_category": "内窓",
+            "window_type": "引違い窓",
+            "size_mode": "CUSTOM",
+            "order_width": 1200,
+            "order_height": 900,
+            "body_color": "COL-S",
+            "glass_family": "Low-E複層",
+            "frame_spec": "standard",
+            "lower_frame_spec": "general",
+            "fukashi_presence": "none",
+            "product_variant": "standard",
+            "quantity": 1
+          },
+          "confirmation_requests": [
+            {
+              "code": "INPLUS_SALES_REQUEST_CONFIRM",
+              "status": "ESTIMATE_CONFIRM_REQUIRED",
+              "confirmation_to": "積算／LIXIL",
+              "message": "営業入力で確定しない仕様は、選択した希望条件を積算／LIXIL確認事項として見積依頼へ引き継ぎます。"
+            }
+          ],
+          "sales_request_handoff": {
+            "supply_form": "ESTIMATION_RESPONSIBILITY",
+            "glass_detail": "MANUFACTURER_ESTIMATE_CONFIRMATION"
+          },
+          "sales_request_state": "READY_FOR_MANUFACTURER_ESTIMATE",
+          "display_summary": [
+            {
+              "key": "product_variant",
+              "label": "商品仕様",
+              "value": "標準仕様",
+              "semantic_slot": "product_variant"
+            },
+            {
+              "key": "window_type",
+              "label": "窓種類",
+              "value": "引違い窓",
+              "semantic_slot": "window_type"
+            },
+            {
+              "key": "body_color",
+              "label": "本体色",
+              "value": "ショコラーデG",
+              "semantic_slot": "body_color"
+            },
+            {
+              "key": "glass_family",
+              "label": "ガラス",
+              "value": "Low-E複層",
+              "semantic_slot": "glass_family"
+            },
+            {
+              "key": "frame_spec",
+              "label": "枠仕様",
+              "value": "標準枠",
+              "semantic_slot": "frame_spec"
+            },
+            {
+              "key": "lower_frame_spec",
+              "label": "下枠仕様",
+              "value": "一般枠",
+              "semantic_slot": "lower_frame_spec"
+            },
+            {
+              "key": "fukashi_presence",
+              "label": "ふかし枠",
+              "value": "なし",
+              "semantic_slot": "fukashi_presence"
+            },
+            {
+              "key": "order_width",
+              "label": "特注W（mm）",
+              "value": "1200",
+              "semantic_slot": "order_width"
+            },
+            {
+              "key": "order_height",
+              "label": "特注H（mm）",
+              "value": "900",
+              "semantic_slot": "order_height"
+            }
+          ],
+          "validation_state": "NEEDS_REVALIDATION",
+          "source_mode": "CANONICAL_RUNTIME",
+          "product_id": "SER-LIXIL-INPLUS",
+          "product_source": "RUNTIME_MASTER",
+          "captured_at": "2026-12-27T07:40:21.893Z"
+        }
+      }
+    ]
+  },
+  "own": [
+    "開口の左右に余白を残してください。",
+    "納品前に現場へ電話してください。",
+    "相談を希望",
+    "現場の北側から搬入してください。"
+  ],
+  "expected": [
+    "EW",
+    "サーモスA",
+    "開口の左右に余白を残してください。",
+    "納品前に現場へ電話してください。",
+    "相談を希望",
+    "現場の北側から搬入してください。"
+  ]
+}

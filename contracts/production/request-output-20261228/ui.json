@@ -1,0 +1,17 @@
+{
+  "record_type": "CONVERSATION_HUMAN_RESPONSE_SOURCE",
+  "source": "Direct user message in this three-application request output conversation",
+  "text": "オッケー。上記仕様でいこう。",
+  "review": {
+    "path": "/private/tmp/requests-production.VkU0qPB9/evidence/approved.pdf",
+    "sha256": "f713b696f8892958c448f147a9d656628f110508cc5e8e3ebdeaba448faa52c1",
+    "location": "REVIEWED_REQUEST_RELEASE_EVIDENCE",
+    "observed_at": "2026-12-27T17:00:59.063771+00:00"
+  },
+  "source_files": {
+    "path": "/private/tmp/requests-production.VkU0qPB9/evidence/sash/approved-files.json",
+    "sha256": "3e48f9fadb7dc6823652b6de038138d3aa3399e65d2904e42bf531d3fa28c273",
+    "location": "REVIEWED_REQUEST_RELEASE_EVIDENCE",
+    "observed_at": "2026-12-27T17:00:59.063874+00:00"
+  }
+}

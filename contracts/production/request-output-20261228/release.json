@@ -1,0 +1,15 @@
+{
+  "record_type": "CONVERSATION_HUMAN_RESPONSE_SOURCE",
+  "source": "Direct user message in this three-application request output conversation",
+  "text": "本番公開まですませよう",
+  "scope": "SASH_REQUEST_IMAGES_AUTHORED_NOTES_20261228_V1",
+  "ui_confirmation_sha256": "68dd3679dab20acaa9ef122f61de7f1c5229338445fca0ab15ff3684d7d308f0",
+  "approved_file_manifest_sha256": "3e48f9fadb7dc6823652b6de038138d3aa3399e65d2904e42bf531d3fa28c273",
+  "destination": {
+    "provider": "VERCEL",
+    "project_id": "prj_4z0zqW6yKyPuFINODfGX8LPBuJRP",
+    "team_id": "team_AkuHacuJlCl8LuvaFpCzFmbv",
+    "alias": "https://sash-app-wave3-preview.vercel.app",
+    "production_branch": "main"
+  }
+}
