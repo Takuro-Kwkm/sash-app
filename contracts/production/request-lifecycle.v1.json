@@ -1,0 +1,58 @@
+{
+  "schema": "NATIVE_RELEASE_LIFECYCLE_CONFIGURATION_V1",
+  "repository": "Takuro-Kwkm/sash-app",
+  "connections": [
+    {
+      "product_id": "SASH_REQUEST_DOCUMENT",
+      "scope": "SASH_REQUEST_IMAGES_AUTHORED_NOTES_20261228_V1",
+      "connection_product_id": "SER-LIX-EW"
+    }
+  ],
+  "destination_source": {
+    "path": "contracts/production/app-release.v1.json",
+    "pointers": {
+      "alias": [
+        "deployment",
+        "production_url"
+      ],
+      "project_id": [
+        "deployment",
+        "project_id"
+      ],
+      "team_id": [
+        "deployment",
+        "team_id"
+      ],
+      "provider": [
+        "deployment",
+        "provider"
+      ],
+      "production_branch": [
+        "production_branch"
+      ]
+    }
+  },
+  "qa_command": [
+    "node",
+    "scripts/production/request-publication-qa.mjs",
+    "--profile",
+    "{profile}",
+    "--url",
+    "{url}",
+    "--sha",
+    "{sha}",
+    "--output",
+    "{output}"
+  ],
+  "qa_evidence": "{output}/evidence.json",
+  "qa_dependencies": [
+    "playwright"
+  ],
+  "completed_work": "INSPECT_ONLY",
+  "upstream_targets": {
+    "SER-LIX-EW": [
+      "SASH_REQUEST_DOCUMENT"
+    ]
+  },
+  "scope_policy": "Application print presentation only. The native product route identifies its host in the reviewed sample. Product lifecycle, validation, selection and storage remain unchanged."
+}

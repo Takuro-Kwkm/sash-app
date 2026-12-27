@@ -10,6 +10,23 @@ const text=(value)=>String(value??'').trim();
 const nullable=(value)=>text(value)||null;
 const clone=(value)=>globalThis.structuredClone?globalThis.structuredClone(value):JSON.parse(JSON.stringify(value));
 
+// Older snapshots only have typed messages. A saved form (even when cleared)
+// supersedes those messages. Keep the internal issues and state unchanged.
+export function authoredRequestFields(row){
+  const saved=row.user_requirements;
+  const legacy=saved?[]:(row.issues??[]).filter(issue=>issue?.kind==='USER_REQUIREMENT');
+  const note=saved?text(saved.text):text(legacy.find(issue=>issue.field==='user_requirements')?.message)
+    .replace(/^ユーザーの要望：/,'').trim();
+  const special=saved?saved.special_specification_requested===true:
+    row.specialRequested===true||legacy.some(issue=>issue.field==='special_specification_requested');
+  const fields=[];
+  if(special)fields.push(['特別仕様の相談','相談を希望']);
+  if(note)fields.push(['ご要望',note]);
+  const memo=text(row.memo);
+  if(memo&&memo!==note)fields.push([note?'開口備考':'ご要望',memo]);
+  return fields;
+}
+
 const TYPE_KEYS=new Set(['window_type','opening_type','door_type']);
 const SIZE_KEYS=new Set(['size','custom_width','width','custom_height','height','size_w','size_h','order_width','order_height']);
 const OMIT_MAJOR_KEYS=new Set([...TYPE_KEYS,...SIZE_KEYS]);
@@ -132,6 +149,7 @@ export function createEstimateOutputModel({project,estimate,openings,generatedAt
       room_name:nullable(opening?.room_name),
       location:nullable(opening?.location),
       memo:nullable(opening?.memo),
+      ...(snapshot?.user_requirements?{user_requirements:clone(snapshot.user_requirements)}:{}),
       manufacturer:nullable(snapshot?.manufacturer),
       series:nullable(snapshot?.series),
       product_variant:nullable(summaryValue(snapshot,['product_variant'])??snapshot?.configuration?.product_variant),

@@ -1,0 +1,18 @@
+{
+  "schema": "NATIVE_LOCAL_RELEASE_REFERENCE_V1",
+  "repository": "Takuro-Kwkm/sash-app",
+  "shared_contract": {
+    "repository": "Takuro-Kwkm/product-ui-contracts",
+    "ref": "31031eb331097ee3b34cb0c1af403cac68cc5ae0"
+  },
+  "local_qa_release_policy": {
+    "schema": "COMMON_NATIVE_LOCAL_RELEASE_V1",
+    "actions_dispatch_authority": false,
+    "retained_profile": {
+      "path": "contracts/production/release-profiles/request-output-20261228.v1.json",
+      "sha256": "299bf4209939ce5c576dc0ca22eba4e03a87fcbec92204536712e97ca4b1751e"
+    },
+    "product_id": "SASH_REQUEST_DOCUMENT",
+    "scope": "SASH_REQUEST_IMAGES_AUTHORED_NOTES_20261228_V1"
+  }
+}
