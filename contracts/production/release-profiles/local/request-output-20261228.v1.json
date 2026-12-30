@@ -3,7 +3,7 @@
   "repository": "Takuro-Kwkm/sash-app",
   "shared_contract": {
     "repository": "Takuro-Kwkm/product-ui-contracts",
-    "ref": "31031eb331097ee3b34cb0c1af403cac68cc5ae0"
+    "ref": "ea411d276af34acde0b0e692ba3d505e1cb665ad"
   },
   "local_qa_release_policy": {
     "schema": "COMMON_NATIVE_LOCAL_RELEASE_V1",
